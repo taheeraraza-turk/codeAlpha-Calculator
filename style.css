@@ -1,0 +1,93 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #111; /* simple dark background */
+}
+
+/* Calculator Box */
+.calculator {
+  background: #1e1e1e;
+  padding: 20px;
+  border-radius: 16px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.6);
+  width: 320px;
+}
+
+#display {
+  width: 100%;
+  height: 70px;
+  border: none;
+  border-radius: 10px;
+  margin-bottom: 20px;
+  padding: 15px;
+  font-size: 2rem;
+  text-align: right;
+  background: #000;
+  color: #0f0; /* green text like bold digital calculator */
+  outline: none;
+}
+
+/* Buttons Grid */
+.buttons {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+}
+
+/* General Button Style */
+button {
+  height: 65px;
+  border: none;
+  border-radius: 10px;
+  font-size: 1.5rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.15s ease-in-out;
+  background: #333;
+  color: #fff;
+}
+
+/* Hover & Active */
+button:hover {
+  background: #444;
+}
+button:active {
+  transform: scale(0.95);
+}
+
+/* Special buttons */
+button:nth-child(4n) { /* Operators (+ - * /) */
+  background: #ff9800;
+  color: #000;
+}
+
+button:nth-child(4n):hover {
+  background: #e68900;
+}
+
+button:nth-child(15) { /* = button */
+  background: #2ecc50;
+  color: #fff;
+}
+button:nth-child(15):hover {
+  background: #27ae40;
+}
+
+button:nth-child(14) { /* = button */
+  background: #cc2e4e;
+  color: #fff;
+}
+
+button:nth-child(14):hover {
+  background: #ae2737;
+}
